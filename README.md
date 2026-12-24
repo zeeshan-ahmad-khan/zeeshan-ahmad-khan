@@ -6,4 +6,6 @@
 
 <p><a href="https://zeeshan.allbluez.in/fullstack"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/skills-dark.svg"><img src="assets/skills-light.svg" width="100%" alt="Skills and tools. Frontend: React, Next.js, React Native, Electron, Redux Toolkit, Zustand, Tailwind CSS, Material UI. Backend: Node.js, Express, TypeScript, Python, REST APIs, Socket.io, JWT, webhooks. Databases: PostgreSQL, MongoDB, MySQL, Schema design, indexes, data sync. AI: Claude, ChatGPT and Gemini APIs, AI-powered ETL pipelines, report generation. Cloud: AWS EC2 and S3, Linux servers, Nginx, PM2, GitHub Actions CI/CD. Tools: Claude Code, Cursor, Windsurf, Git, Vite, Webpack, Jest, React Testing Library."></picture></a></p>
 
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="My GitHub stats and most used languages, updated daily"></picture></p>
+
 <p><a href="https://github.com/all-bluez"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/studio-dark.svg"><img src="assets/studio-light.svg" width="100%" alt="I also run AllBlueZ, my own studio"></picture></a></p>
