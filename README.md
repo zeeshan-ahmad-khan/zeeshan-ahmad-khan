@@ -1,8 +1,7 @@
-### Hi, I am Zeeshan Ahmad Khan
-### I am a self taught frontend web developer.
+<p><picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/name-still-dark.svg"><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="assets/name-still-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/name-dark.svg"><img src="assets/name-light.svg" width="100%" alt="Zeeshan Ahmad Khan, full stack developer. Now at Algoscale Technologies. 5+ years across web, mobile and AI."></picture></p>
 
-### Languages Known: React Js | Redux | Javascript | CSS | Scss | HTML | Python
+I build the screens people use, the APIs and data behind them, and the AI that makes them smarter. Mostly with TypeScript, React, Node.js, PostgreSQL and AWS.
 
-[![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=zeeshan-ahmad-khan&show_icons=true&theme=gruvbox)](https://github.com/zeeshan-ahmad-khan)
+Now at **Algoscale**, before that **CEDCOSS** and **TCS**. I also run [AllBlueZ](https://github.com/all-bluez), my own studio.
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=zeeshan-ahmad-khan&langs_count=10&theme=gruvbox&layout=compact)](https://github.com/zeeshan-ahmad-khan)
+[Portfolio](https://zeeshan.allbluez.in) &nbsp;&nbsp; [Resume](https://zeeshan.allbluez.in/fullstack) &nbsp;&nbsp; [LinkedIn](https://linkedin.com/in/zeeshan-ahmad-khan-178563170) &nbsp;&nbsp; [Email](mailto:prof.gul.zak@gmail.com)
