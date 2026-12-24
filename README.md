@@ -1,4 +1,4 @@
-<p><picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/name-still-dark.svg"><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="assets/name-still-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/name-dark.svg"><img src="assets/name-light.svg" width="100%" alt="Zeeshan Ahmad Khan, full stack developer. Now at Algoscale Technologies. 5+ years across web, mobile and AI."></picture></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/name-dark.svg"><img src="assets/name-light.svg" width="100%" alt="Zeeshan Ahmad Khan, full stack developer. Now at Algoscale Technologies. 5+ years across web, mobile and AI."></picture></p>
 
 <p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/say-dark.svg"><img src="assets/say-light.svg" width="100%" alt="I build the screens people use, the APIs and data behind them, and the AI that makes them smarter."></picture></p>
 
